@@ -1,0 +1,366 @@
+lubuntu-meta (24.04.10) noble; urgency=medium
+
+  * Refreshed dependencies
+  * Added lubuntu-snap-installation-monitor to desktop-recommends
+    [amd64]
+
+ -- Simon Quigley <tsimonq2@ubuntu.com>  Tue, 16 Apr 2024 10:21:42 -0500
+
+lubuntu-meta (24.04.9) noble; urgency=medium
+
+  * Refreshed dependencies
+  * Added firefox to desktop-recommends [amd64 arm64 armhf] (LP: #2060898)
+
+ -- Walter Lapchynski <wxl@ubuntu.com>  Thu, 11 Apr 2024 21:27:39 +0000
+
+lubuntu-meta (24.04.8) noble; urgency=medium
+
+  * Refreshed dependencies
+  * Added network-manager-openvpn to desktop-recommends (LP: #1865855)
+
+ -- Walter Lapchynski <wxl@ubuntu.com>  Thu, 11 Apr 2024 20:30:25 +0000
+
+lubuntu-meta (24.04.7build1) noble; urgency=medium
+
+  * No-change rebuild for CVE-2024-3094
+
+ -- Steve Langasek <steve.langasek@ubuntu.com>  Sun, 31 Mar 2024 09:13:28 +0000
+
+lubuntu-meta (24.04.7) noble; urgency=medium
+
+  * Refreshed dependencies
+  * Added orca to desktop-recommends
+
+ -- Simon Quigley <tsimonq2@ubuntu.com>  Mon, 11 Mar 2024 14:57:13 -0500
+
+lubuntu-meta (24.04.6) noble; urgency=medium
+
+  * Refreshed dependencies
+  * Added ghostscript to desktop
+  * Added okular to desktop-recommends
+  * Added picom-conf to desktop-recommends
+  * Removed ghostscript-x from desktop
+  * Removed qpdfview from desktop-recommends
+
+ -- Simon Quigley <tsimonq2@ubuntu.com>  Thu, 25 Jan 2024 17:55:31 -0600
+
+lubuntu-meta (24.04.5) noble; urgency=medium
+
+  * Fix update.cfg to use https instead of git+ssh for seed repositories;
+    ssh credentials should not be required in the environment to run
+    ./update, and Ubuntu does not.
+  * Refreshed dependencies
+  * Removed muon from desktop-recommends
+
+ -- Steve Langasek <steve.langasek@ubuntu.com>  Mon, 04 Dec 2023 21:22:59 +0000
+
+lubuntu-meta (24.04.4) noble; urgency=medium
+
+  * Refreshed dependencies
+  * Added redshift-qt to desktop-recommends
+  * Moved breeze-cursor-theme to desktop-recommends
+  * Moved kde-style-breeze to desktop-recommends
+  * Moved lubuntu-artwork to desktop-recommends
+  * Moved lubuntu-default-settings to desktop-recommends
+  * Moved lubuntu-grub-theme to desktop-recommends
+  * Moved lxqt-about to desktop-recommends
+  * Moved oxygen-icon-theme to desktop-recommends
+  * Moved plymouth-theme-lubuntu-logo to desktop-recommends
+  * Moved plymouth-theme-lubuntu-text to desktop-recommends
+  * Moved qterminal to desktop-recommends
+  * Moved x11-utils to desktop-recommends
+
+ -- Simon Quigley <tsimonq2@ubuntu.com>  Mon, 27 Nov 2023 12:00:14 -0600
+
+lubuntu-meta (24.04.3) noble; urgency=medium
+
+  * Refreshed dependencies
+  * Added blueman to desktop-recommends
+  * Removed bluedevil from desktop
+
+ -- Simon Quigley <tsimonq2@ubuntu.com>  Fri, 17 Nov 2023 12:25:15 -0600
+
+lubuntu-meta (24.04.2) noble; urgency=medium
+
+  * Refreshed dependencies
+  * Added aptitude to desktop-recommends
+
+ -- Simon Quigley <tsimonq2@ubuntu.com>  Tue, 14 Nov 2023 20:37:22 -0600
+
+lubuntu-meta (24.04.1) noble; urgency=medium
+
+  * Refreshed dependencies
+  * Added fonts-dejavu-core to desktop
+  * Added lxqt-menu-data to desktop
+  * Removed fonts-dejavu-mono from desktop-recommends
+  * Moved arc-theme to desktop-recommends
+  * Moved genisoimage to desktop-recommends
+  * Moved gvfs-backends to desktop-recommends
+  * Moved network-manager-gnome to desktop-recommends
+  * Moved obconf-qt to desktop-recommends
+  * Moved papirus-icon-theme to desktop-recommends
+  * Moved pavucontrol-qt to desktop-recommends
+  * Moved pinentry-qt to desktop-recommends
+  * Moved printer-driver-gutenprint to desktop-recommends
+  * Moved software-properties-qt to desktop-recommends
+  * Moved usb-creator-kde to desktop-recommends
+  * Moved xscreensaver to desktop-recommends
+  * Moved xscreensaver-data-extra to desktop-recommends
+  * Moved xscreensaver-gl to desktop-recommends
+  * Moved xscreensaver-gl-extra to desktop-recommends
+
+ -- Simon Quigley <tsimonq2@ubuntu.com>  Sun, 12 Nov 2023 15:11:53 -0600
+
+lubuntu-meta (23.10.2) mantic; urgency=medium
+
+  * Refreshed dependencies
+  * Added fontconfig to desktop
+
+ -- Steve Langasek <steve.langasek@ubuntu.com>  Mon, 18 Sep 2023 21:34:00 +0000
+
+lubuntu-meta (23.10.1) mantic; urgency=medium
+
+  * Refreshed dependencies
+  * Added fonts-dejavu-mono to desktop-recommends
+  * Added fonts-noto-color-emoji to desktop-recommends
+  * Added fonts-noto-core to desktop-recommends
+  * Added inxi to desktop-recommends
+  * Removed fonts-dejavu-core from desktop
+  * Removed fonts-freefont-ttf from desktop
+
+ -- Simon Quigley <tsimonq2@ubuntu.com>  Fri, 25 Aug 2023 20:13:29 -0500
+
+lubuntu-meta (23.04.6) lunar; urgency=medium
+
+  * Refreshed dependencies
+  * Added pipewire-audio to desktop
+  * Removed pipewire-alsa from desktop
+  * Removed pipewire-pulse from desktop
+
+ -- Aaron Rainbolt <arraybolt3@ubuntu.com>  Fri, 31 Mar 2023 12:37:15 -0500
+
+lubuntu-meta (23.04.5) lunar; urgency=medium
+
+  * Refreshed dependencies
+  * Added libreoffice-calc to desktop-recommends [riscv64]
+  * Added libreoffice-gtk3 to desktop-recommends [riscv64]
+  * Added libreoffice-impress to desktop-recommends [riscv64]
+  * Added libreoffice-qt5 to desktop-recommends [riscv64]
+  * Added libreoffice-writer to desktop-recommends [riscv64]
+  * Removed fwupd-signed from desktop-recommends [armhf]
+
+ -- Aaron Rainbolt <arraybolt3@ubuntu.com>  Thu, 16 Mar 2023 14:35:22 -0500
+
+lubuntu-meta (23.04.4) lunar; urgency=medium
+
+  * Refreshed dependencies
+  * Added picom to desktop-recommends
+  * Removed compton-conf from desktop-recommends
+
+ -- Aaron Rainbolt <arraybolt3@ubuntu.com>  Sun, 01 Jan 2023 02:08:10 -0600
+
+lubuntu-meta (23.04.3) lunar; urgency=medium
+
+  * Refreshed dependencies
+  * Added pipewire-alsa to desktop
+
+ -- Aaron Rainbolt <arraybolt3@ubuntu.com>  Tue, 27 Dec 2022 19:30:14 -0600
+
+lubuntu-meta (23.04.2) lunar; urgency=medium
+
+  * Refreshed dependencies
+  * Added gstreamer1.0-pipewire to desktop
+  * Added libspa-0.2-bluetooth to desktop
+  * Added pipewire to desktop
+  * Added pipewire-pulse to desktop
+  * Added wireplumber to desktop-recommends
+  * Removed pulseaudio from desktop
+  * Removed pulseaudio-module-bluetooth from desktop
+
+ -- Aaron Rainbolt <arraybolt3@ubuntu.com>  Wed, 21 Dec 2022 04:33:38 -0600
+
+lubuntu-meta (23.04.1) lunar; urgency=medium
+
+  * Refreshed dependencies
+  * Moved xfonts-efont-unicode to desktop-recommends
+  * Added qtxdg-tools to desktop
+  * Upgraded debhelper version to 13.
+  * Added 'Rules-Requires-Root: no' to debian/control to silence a Lintian
+    gripe.
+  * Bumped Standards-Version to 4.6.1, no changes necessary.
+  * Removed trailing whitespace from changelog.
+  * Dropped obsolete Conflicts/Replaces/Provides.
+
+ -- Aaron Rainbolt <arraybolt3@gmail.com>  Wed, 02 Nov 2022 13:10:42 -0500
+
+lubuntu-meta (22.10.3) kinetic; urgency=medium
+
+  * Refreshed dependencies
+  * Added curl to desktop-recommends
+  * Added xdg-desktop-portal-lxqt to desktop
+
+ -- Simon Quigley <tsimonq2@ubuntu.com>  Sat, 11 Jun 2022 16:23:42 -0400
+
+lubuntu-meta (22.10.2) kinetic; urgency=medium
+
+  * Refreshed dependencies
+  * Removed acpi-support from desktop [amd64]
+
+ -- Steve Langasek <steve.langasek@ubuntu.com>  Fri, 29 Apr 2022 02:57:04 +0000
+
+lubuntu-meta (22.10.1) kinetic; urgency=medium
+
+  * Switch to kinetic
+  * Refreshed dependencies
+  * Moved acpi-support to desktop [amd64]
+
+ -- Steve Langasek <steve.langasek@ubuntu.com>  Tue, 26 Apr 2022 20:11:52 +0000
+
+lubuntu-meta (22.04.3) jammy; urgency=medium
+
+  * Refreshed dependencies
+  * Removed ttf-ubuntu-font-family from desktop-recommends
+
+ -- Steve Langasek <steve.langasek@ubuntu.com>  Thu, 10 Mar 2022 00:21:50 +0000
+
+lubuntu-meta (22.04.2) jammy; urgency=medium
+
+  * Refreshed dependencies
+  * Removed firefox from desktop-recommends [amd64 arm64 armhf ppc64el
+    s390x]
+
+ -- Dan Simmons <kc2bez@lubuntu.me>  Sat, 12 Feb 2022 17:28:50 -0500
+
+lubuntu-meta (22.04.1) jammy; urgency=medium
+
+  * Refreshed dependencies
+  * Added language-selector-common to desktop
+  * Removed fcitx from desktop
+  * Removed fcitx-frontend-qt5 from desktop
+  * Removed k3b from desktop-recommends
+  * Removed trojita from desktop-recommends
+  * Removed xz-utils from desktop
+
+ -- Dan Simmons <kc2bez@lubuntu.me>  Sat, 15 Jan 2022 14:48:37 -0500
+
+lubuntu-meta (21.04.1) hirsute; urgency=medium
+
+  * Updated tooling configuration for Hirsute.
+  * Added check for germinate in update script.
+  * Refreshed dependencies
+  * Added lxqt-archiver to desktop-recommends
+  * Added ubuntu-drivers-common to desktop [riscv64]
+  * Added usb-creator-kde to desktop [arm64 armhf ppc64el riscv64 s390x]
+  * Removed ark from desktop-recommends
+
+ -- Walter Lapchynski <wxl@ubuntu.com>  Thu, 04 Mar 2021 13:43:42 -0800
+
+lubuntu-meta (20.10.1) groovy; urgency=medium
+
+  * Refreshed dependencies
+  * Added lubuntu-grub-theme to desktop
+  * Added pcmanfm-qt to desktop [riscv64]
+  * Added plasma-discover to desktop-recommends [riscv64]
+  * Added snapd to desktop-recommends [riscv64]
+
+ -- Raman Sarda <theloudspeaker@lubuntu.me>  Sun, 19 Jul 2020 03:36:44 +0530
+
+lubuntu-meta (20.04.8) focal; urgency=medium
+
+  * Refreshed dependencies
+  * Added hplip to desktop-recommends [riscv64]
+  * Added xfonts-efont-unicode to desktop
+
+ -- Raman Sarda <theloudspeaker@lubuntu.me>  Tue, 21 Apr 2020 00:53:24 +0530
+
+lubuntu-meta (20.04.7) focal; urgency=medium
+
+  * Refreshed dependencies
+  * Removed lubuntu-grub-theme from desktop
+  * Removed xfonts-efont-unicode from desktop
+  * Added packages for the riscv64 architecture
+
+ -- Simon Quigley <tsimonq2@ubuntu.com>  Sun, 19 Apr 2020 18:01:49 -0500
+
+lubuntu-meta (20.04.6) focal; urgency=medium
+
+  * Refreshed dependencies
+  * Added libreoffice-qt5 to desktop-recommends
+
+ -- Dan Simmons <kc2bez@lubuntu.me>  Sat, 01 Feb 2020 13:51:53 -0500
+
+lubuntu-meta (20.04.5) focal; urgency=medium
+
+  * Refreshed dependencies
+  * Added lxqt-policykit to desktop
+
+ -- Walter Lapchynski <wxl@ubuntu.com>  Sun, 26 Jan 2020 14:54:43 -0800
+
+lubuntu-meta (20.04.4) focal; urgency=medium
+
+  * Refreshed dependencies
+  * Added lubuntu-grub-theme to desktop
+  * Added xfonts-efont-unicode to desktop
+
+ -- Raman Sarda <theloudspeaker@lubuntu.me>  Wed, 25 Dec 2019 16:43:46 +0530
+
+lubuntu-meta (20.04.3) focal; urgency=medium
+
+  * update.cfg: Stop updating for i386 to avoid unnecessary noise.
+
+ -- Adam Conrad <adconrad@ubuntu.com>  Tue, 10 Dec 2019 14:50:50 -0800
+
+lubuntu-meta (20.04.2) focal; urgency=medium
+
+  * Refreshed dependencies
+  * Added xscreensaver-data-extra to desktop
+  * Added xscreensaver-gl to desktop
+  * Added xscreensaver-gl-extra to desktop
+
+ -- Raman Sarda <theloudspeaker@lubuntu.me>  Thu, 14 Nov 2019 02:17:06 +0530
+
+lubuntu-meta (20.04.1) focal; urgency=medium
+
+  * Refreshed dependencies
+  * Added lubuntu-update-notifier to desktop
+  * Added dch -r "" to update script
+
+ -- Hans P Möller <hmollercl@lubuntu.me>  Mon, 04 Nov 2019 02:52:30 +0000
+
+lubuntu-meta (19.10.7) focal; urgency=medium
+
+  * Welcome to the Focal Fossa!
+  * Refreshed dependencies
+  * Removed fwupdate from desktop [amd64 arm64 armhf i386]
+
+ -- Simon Quigley <tsimonq2@ubuntu.com>  Fri, 18 Oct 2019 15:38:19 -0500
+
+lubuntu-meta (19.10.6) eoan; urgency=medium
+
+  * Refreshed dependencies
+  * Removed fwupdate from desktop [amd64 arm64 armhf i386] (Fixes: #1841744)
+
+ -- Mario Limonciello <mario.limonciello@dell.com>  Thu, 29 Aug 2019 14:29:27 -0500
+
+lubuntu-meta (19.10.5) eoan; urgency=medium
+
+  * Updated README.
+
+ -- Walter Lapchynski <wxl@ubuntu.com>  Mon, 19 Aug 2019 20:57:52 -0700
+
+lubuntu-meta (19.10.4) eoan; urgency=medium
+
+  * Refreshed dependencies.
+  * Removed fcitx-ui-qimpanel from desktop.
+
+ -- Walter Lapchynski <wxl@ubuntu.com>  Mon, 19 Aug 2019 20:38:00 -0700
+
+lubuntu-meta (19.10.3) eoan; urgency=medium
+
+  * Refreshed dependencies
+  * Added screengrab to desktop-recommends
+
+ -- Hans P Möller <hmoller@gmail.com>  Tue, 13 Aug 2019 20:42:29 -0400
+
+# Older entries have been removed from this changelog.
+# To read the complete changelog use `apt changelog lubuntu-desktop`.
